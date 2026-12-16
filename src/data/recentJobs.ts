@@ -1,0 +1,8 @@
+export const recentJobsList = [
+  { area: "Corstorphine", locationDetail: "EH12 St John's Road", tyresFitted: "2x Hankook Kinergy 4S2 (205/55 R16)", vehicle: "Hyundai Tucson", responseTime: "42 mins", notes: "Scheduled driveway appointment fitting all-season tyres with new valves." },
+  { area: "Sighthill", locationDetail: "EH11 Bankhead Industrial", tyresFitted: "4x Michelin Agilis CrossClimate (215/65 R16C)", vehicle: "Ford Transit Van", responseTime: "55 mins", notes: "Commercial fleet van tyre replacement completed at business yard with itemised VAT receipt." },
+  { area: "Bonnyrigg", locationDetail: "EH19 High Street", tyresFitted: "1x BSAU159 Combi-Plug Puncture Repair", vehicle: "Kia Sportage", responseTime: "28 mins", notes: "Permanent internal puncture repair carried out at customer home." },
+  { area: "Portobello", locationDetail: "EH15 High Street", tyresFitted: "2x Kumho Solus 4S HA32 (195/55 R16)", vehicle: "Ford Fiesta", responseTime: "38 mins", notes: "Same-day workplace car park fitting while customer was at work." },
+  { area: "Broxburn", locationDetail: "EH52 Houston Ind. Estate", tyresFitted: "2x Continental VanContact 100 (235/65 R16C)", vehicle: "Mercedes Sprinter", responseTime: "45 mins", notes: "Heavy-duty 8-ply commercial tyres fitted on-site for Lothian courier firm." },
+  { area: "Haddington", locationDetail: "EH41 Gateside", tyresFitted: "2x Bridgestone Turanza 6 (215/50 R17)", vehicle: "Mazda CX-30", responseTime: "46 mins", notes: "Pre-booked afternoon home fitting with computerised wheel balancing." }
+];
