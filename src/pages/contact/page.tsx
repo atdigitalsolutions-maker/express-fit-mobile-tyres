@@ -36,7 +36,7 @@ const schema = {
     {
       "@type": "AutoRepair",
       "@id": `${SITE_URL}/#localbusiness`,
-      name: `Express Fit Mobile Tyres`,
+      name: `Expressfit Mobile Tyres`,
       address: {
         "@type": "PostalAddress",
         streetAddress: location.address,

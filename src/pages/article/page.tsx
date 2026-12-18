@@ -33,7 +33,7 @@ export default function ArticlePage() {
         <img
           src={article.image}
           alt={article.title}
-          title={`${article.title} | Express Fit Mobile Tyres`}
+          title={`${article.title} | Expressfit Mobile Tyres`}
           className="w-full h-full object-cover object-top"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>

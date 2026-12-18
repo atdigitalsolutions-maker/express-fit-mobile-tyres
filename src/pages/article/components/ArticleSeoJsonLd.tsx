@@ -17,12 +17,12 @@ export default function ArticleSeoJsonLd({ article }: Props) {
     "dateModified": article.publishedAt,
     "author": {
       "@type": "Organization",
-      "name": "Express Fit Mobile Tyres",
+      "name": "Expressfit Mobile Tyres",
       "url": SITE_URL
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Express Fit Mobile Tyres",
+      "name": "Expressfit Mobile Tyres",
       "url": SITE_URL
     },
     "mainEntityOfPage": {

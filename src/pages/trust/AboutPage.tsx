@@ -21,7 +21,7 @@ export default function AboutPage() {
           <div className="flex items-center gap-4">
             <Link to="/recent-jobs" className="text-sm text-gray-300 hover:text-white hidden sm:inline">Recent Jobs</Link>
             <Link to="/guides" className="text-sm text-gray-300 hover:text-white hidden sm:inline">Guides</Link>
-            <a href="tel:01313812432" className="bg-red-600 hover:bg-red-500 text-white font-bold px-4 py-2 rounded-xl text-sm">Call 24/7: 0131 381 2432</a>
+            <a href="tel:0131 381 2432" className="bg-red-600 hover:bg-red-500 text-white font-bold px-4 py-2 rounded-xl text-sm">Call 24/7: 0131 381 2432</a>
           </div>
         </div>
       </header>
@@ -51,8 +51,8 @@ export default function AboutPage() {
           </ul>
           <h2 className="text-2xl font-bold">24/7 Dispatch &amp; Contact Details</h2>
           <p className="text-gray-700">
-            <strong>Service Area:</strong> Edinburgh & The Lothians<br />
-            <strong>24/7 Emergency &amp; Booking Line:</strong> <a href="tel:01313812432" className="text-red-600 hover:text-red-500 font-bold">0131 381 2432</a><br />
+            <strong>Business Name:</strong> Expressfit Mobile Tyres<br /><strong>Address:</strong> 8 Calder Cres, Edinburgh, EH11 4JG<br /><strong>Google Maps Profile:</strong> <a href="https://maps.app.goo.gl/wLAne9EuF3ksyQRC7" target="_blank" rel="noopener noreferrer" className="text-red-600 font-semibold hover:underline">View Expressfit Mobile Tyres on Google Maps</a><br /><strong>Service Area:</strong> Edinburgh & The Lothians<br />
+            <strong>24/7 Emergency &amp; Booking Line:</strong> <a href="tel:0131 381 2432" className="text-red-600 hover:text-red-500 font-bold">0131 381 2432</a><br />
             <strong>Email Enquiries:</strong> info@expressfitmobiletyres.co.uk
           </p>
         </div>

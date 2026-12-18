@@ -15,7 +15,7 @@ export const siteArticles: ContentArticle[] = [
     slug: "emergency-mobile-tyre-fitting",
     category: "Core Service",
     title: "24/7 Emergency Mobile Tyre Fitting in Edinburgh & The Lothians",
-    metaTitle: "24/7 Emergency Mobile Tyre Fitting Edinburgh | Express Fit Mobile Tyres",
+    metaTitle: "24/7 Emergency Mobile Tyre Fitting Edinburgh | Expressfit Mobile Tyres",
     metaDescription: "Stranded with a blowout or flat tyre in  Our mobile vans reach you in 45-60 mins day or night. Call 0131 381 2432.",
     readTime: "4 min read",
     summary: "When a tyre blows out along the A720 City Bypass, M8, M9 and A1 or outside your home in Edinburgh, towing your vehicle to a fixed garage wastes hours. Our 24/7 rapid-response vans bring the tyre workshop straight to your vehicle.",
@@ -66,13 +66,13 @@ export const siteArticles: ContentArticle[] = [
     slug: "local-corridor-breakdown-guide",
     category: "Local Road Guides",
     title: "A720 Edinburgh City Bypass, M8 & A1 Roadside Tyre Guide",
-    metaTitle: "A720 Edinburgh City Bypass, M8 & A1 Roadside Tyre Guide | Express Fit Mobile Tyres",
-    metaDescription: "Rapid 24/7 mobile tyre fitting and roadside safety steps for breakdowns along the A720 City Bypass, M8 Livingston, and A1 East Lothian. Call Express Fit Mobile Tyres 24/7 on 0131 381 2432.",
+    metaTitle: "A720 Edinburgh City Bypass, M8 & A1 Roadside Tyre Guide | Expressfit Mobile Tyres",
+    metaDescription: "Rapid 24/7 mobile tyre fitting and roadside safety steps for breakdowns along the A720 City Bypass, M8 Livingston, and A1 East Lothian. Call Expressfit Mobile Tyres 24/7 on 0131 381 2432.",
     readTime: "4 min read",
     summary: "Rapid 24/7 mobile tyre fitting and roadside safety steps for breakdowns along the A720 City Bypass, M8 Livingston, and A1 East Lothian.",
     sections: [
       { heading: "Safe Stopping Procedure on Major Edinburgh Routes", body: "The A720 Edinburgh City Bypass—especially around Sheriffhall, Straiton, Dreghorn, and Gogarburn—carries heavy commuter traffic with limited hard-shoulder space. Exit at the nearest junction onto a safe local road before stopping." },
-      { heading: "24/7 Mobile Van Dispatch Across Edinburgh & The Lothians", body: "Switch on your hazard lights, stay clear of live traffic lanes, and call Express Fit Mobile Tyres on 0131 381 2432. Our mobile vans reach Edinburgh, Leith, Livingston, Dalkeith, and Musselburgh in 45 to 60 minutes." }
+      { heading: "24/7 Mobile Van Dispatch Across Edinburgh & The Lothians", body: "Switch on your hazard lights, stay clear of live traffic lanes, and call Expressfit Mobile Tyres on 0131 381 2432. Our mobile vans reach Edinburgh, Leith, Livingston, Dalkeith, and Musselburgh in 45 to 60 minutes." }
     ],
     faqs: [
       { question: "Do you operate late at night and on holidays?", answer: "Yes. Our emergency mobile tyre technicians work 24/7 across Edinburgh, Leith, Livingston, Dalkeith, Musselburgh, Bathgate, Penicuik and Haddington." }
@@ -82,12 +82,12 @@ export const siteArticles: ContentArticle[] = [
     slug: "mobile-tyre-fitting-cost-guide",
     category: "Core Service",
     title: "How Much Does Mobile Tyre Fitting Cost in ",
-    metaTitle: "Mobile Tyre Fitting Prices & Cost Guide Edinburgh | Express Fit Mobile Tyres",
+    metaTitle: "Mobile Tyre Fitting Prices & Cost Guide Edinburgh | Expressfit Mobile Tyres",
     metaDescription: "Transparent pricing breakdown for 24/7 mobile tyre fitting, puncture repairs, and locking wheel nut removal in Edinburgh & The Lothians.",
     readTime: "4 min read",
     summary: "Many drivers assume having a tyre technician come to their driveway or roadside costs far more than visiting a depot. Here is how all-inclusive mobile pricing works.",
     sections: [
-      { heading: "All-Inclusive Fitting vs. Hidden Depot Extras", body: "Express Fit Mobile Tyres quotes an all-inclusive price upfront covering the tyre, mobile call-out to Edinburgh, Leith, Livingston, Dalkeith, Musselburgh, Bathgate, Penicuik and Haddington, new valve, digital wheel balancing, and old tyre disposal." },
+      { heading: "All-Inclusive Fitting vs. Hidden Depot Extras", body: "Expressfit Mobile Tyres quotes an all-inclusive price upfront covering the tyre, mobile call-out to Edinburgh, Leith, Livingston, Dalkeith, Musselburgh, Bathgate, Penicuik and Haddington, new valve, digital wheel balancing, and old tyre disposal." },
       { heading: "Daytime Appointments vs. Late-Night Emergency Call-Outs", body: "Scheduled daytime slots offer our lowest fitting rates, while out-of-hours night emergency dispatches along the A720 City Bypass, M8, M9 and A1 carry a transparent emergency call-out rate agreed before dispatch." }
     ],
     faqs: [
@@ -104,7 +104,7 @@ export const siteArticles: ContentArticle[] = [
     summary: "Electric vehicles weigh 20% to 30% more than petrol equivalents due to battery packs and deliver instant torque, demanding reinforced HL/XL acoustic EV tyres.",
     sections: [
       { heading: "Why EVs Require High-Load & Acoustic Foam Tyres", body: "EV-specific tyres from Michelin, Pirelli, Hankook, and Continental feature reinforced sidewalls and internal acoustic foam to keep cabin road noise low." },
-      { heading: "Battery-Safe Jacking Pads & Pressure Calibration", body: "Every Express Fit Mobile Tyres mobile van carries rubber lifting pucks to protect your underfloor battery pack during fitting across Edinburgh, Leith, Livingston, Dalkeith, Musselburgh, Bathgate, Penicuik and Haddington." }
+      { heading: "Battery-Safe Jacking Pads & Pressure Calibration", body: "Every Expressfit Mobile Tyres mobile van carries rubber lifting pucks to protect your underfloor battery pack during fitting across Edinburgh, Leith, Livingston, Dalkeith, Musselburgh, Bathgate, Penicuik and Haddington." }
     ],
     faqs: [
       { question: "Can you fit standard tyres onto an electric car?", answer: "You must always match or exceed the factory XL or HL load index specified on your EV door placard." }
@@ -114,7 +114,7 @@ export const siteArticles: ContentArticle[] = [
     slug: "winter-vs-all-season-tyres",
     category: "Specialist Guides",
     title: "All-Season vs. Summer & Winter Tyres: Best Choice for Edinburgh",
-    metaTitle: "All-Season vs Winter & Summer Tyres Guide | Express Fit Mobile Tyres",
+    metaTitle: "All-Season vs Winter & Summer Tyres Guide | Expressfit Mobile Tyres",
     metaDescription: "Compare all-season, summer, and winter tyres for Edinburgh & The Lothians. Learn how rubber compounds and temperature ratings affect braking.",
     readTime: "5 min read",
     summary: "Choosing the right tyre compound for Scottish winter ice, slush, freezing rain and sub-zero mornings dramatically shortens stopping distances and extends tread life.",
@@ -130,7 +130,7 @@ export const siteArticles: ContentArticle[] = [
     slug: "commercial-van-fleet-tyres",
     category: "Specialist Guides",
     title: "Commercial Van & Fleet Mobile Tyre Fitting in Edinburgh & The Lothians",
-    metaTitle: "Commercial Van & Fleet Mobile Tyre Fitting Edinburgh | Express Fit Mobile Tyres",
+    metaTitle: "Commercial Van & Fleet Mobile Tyre Fitting Edinburgh | Expressfit Mobile Tyres",
     metaDescription: "Keep your vans and business fleet moving in Edinburgh & The Lothians. Heavy-duty 8-ply C-rated commercial tyres fitted on-site. Call 0131 381 2432.",
     readTime: "4 min read",
     summary: "Every hour a delivery van or company vehicle sits waiting at a depot costs money. Our mobile service fits heavy-duty tyres at your yard, job site, or roadside.",
@@ -146,8 +146,8 @@ export const siteArticles: ContentArticle[] = [
     slug: "caravan-motorhome-tyre-fitting",
     category: "Specialist Guides",
     title: "Motorhome, Campervan & Caravan Mobile Tyre Fitting in Edinburgh & Lothians",
-    metaTitle: "Motorhome, Campervan & Caravan Mobile Tyre Fitting in Edinburgh & Lothians | Express Fit Mobile Tyres",
-    metaDescription: "Prepare for Highland touring with fresh CP-rated motorhome and caravan tyres fitted at your Edinburgh or Lothian address. Call Express Fit Mobile Tyres on 0131 381 2432 for on-site fitting.",
+    metaTitle: "Motorhome, Campervan & Caravan Mobile Tyre Fitting in Edinburgh & Lothians | Expressfit Mobile Tyres",
+    metaDescription: "Prepare for Highland touring with fresh CP-rated motorhome and caravan tyres fitted at your Edinburgh or Lothian address. Call Expressfit Mobile Tyres on 0131 381 2432 for on-site fitting.",
     readTime: "4 min read",
     summary: "Prepare for Highland touring with fresh CP-rated motorhome and caravan tyres fitted at your Edinburgh or Lothian address.",
     sections: [
@@ -161,7 +161,7 @@ export const siteArticles: ContentArticle[] = [
     slug: "budget-vs-mid-range-vs-premium-tyres",
     category: "Tyre Advice & Law",
     title: "Budget vs. Mid-Range vs. Premium Tyres: Which Should You Choose?",
-    metaTitle: "Budget vs Mid-Range vs Premium Tyres Comparison | Express Fit Mobile Tyres",
+    metaTitle: "Budget vs Mid-Range vs Premium Tyres Comparison | Expressfit Mobile Tyres",
     metaDescription: "Compare budget, mid-range, and premium tyre brands for braking distance, mileage, and fuel economy.",
     readTime: "5 min read",
     summary: "Choosing between economy, mid-range, and flagship premium tyres affects wet stopping distances, cabin noise, and tread longevity.",
@@ -176,7 +176,7 @@ export const siteArticles: ContentArticle[] = [
     slug: "tpms-warning-light-valve-guide",
     category: "Tyre Advice & Law",
     title: "TPMS Warning Light & Tyre Pressure Sensor Replacement Guide",
-    metaTitle: "TPMS Warning Light & Sensor Replacement Guide | Express Fit Mobile Tyres",
+    metaTitle: "TPMS Warning Light & Sensor Replacement Guide | Expressfit Mobile Tyres",
     metaDescription: "TPMS light flashing or staying on? Learn what causes TPMS faults and how our mobile vans reset and replace sensors.",
     readTime: "4 min read",
     summary: "Modern vehicles fitted with a Tyre Pressure Monitoring System (TPMS) alert you whenever pressure drops or an internal wheel sensor battery fails.",
@@ -191,12 +191,12 @@ export const siteArticles: ContentArticle[] = [
     slug: "pothole-tyre-damage-wheel-balancing",
     category: "Tyre Advice & Law",
     title: "Pothole Tyre Damage, Sidewall Bulges & Wheel Balancing Guide",
-    metaTitle: "Pothole Tyre Damage & Wheel Balancing Guide | Express Fit Mobile Tyres",
+    metaTitle: "Pothole Tyre Damage & Wheel Balancing Guide | Expressfit Mobile Tyres",
     metaDescription: "Hit a deep pothole in  Learn how to spot hidden sidewall bulges and wheel balance vibrations before a blowout occurs.",
     readTime: "4 min read",
     summary: "Striking a sharp pothole or kerb pinches the tyre sidewall against the alloy rim, snapping internal cords even when the tyre does not immediately deflate.",
     sections: [
-      { heading: "Spotting Sidewall Bulges & Balance Weight Loss", body: "An egg-shaped bulge means internal cords have snapped and the tyre must be replaced immediately. Every Express Fit Mobile Tyres fitting includes digital wheel balancing." }
+      { heading: "Spotting Sidewall Bulges & Balance Weight Loss", body: "An egg-shaped bulge means internal cords have snapped and the tyre must be replaced immediately. Every Expressfit Mobile Tyres fitting includes digital wheel balancing." }
     ],
     faqs: [
       { question: "Can a tyre with a sidewall bulge be repaired?", answer: "No. Sidewall bulges cannot be repaired and require immediate replacement." }
@@ -206,7 +206,7 @@ export const siteArticles: ContentArticle[] = [
     slug: "tyre-tread-depth-uk-law",
     category: "Tyre Advice & Law",
     title: "Tyre Tread Depth Law: Legal Minimums, Safety & Inspection Rules",
-    metaTitle: "Tyre Tread Depth Law & Safety Guide | Express Fit Mobile Tyres",
+    metaTitle: "Tyre Tread Depth Law & Safety Guide | Expressfit Mobile Tyres",
     metaDescription: "Learn the legal minimum tyre tread depth (1.6mm) and how to stay compliant with UK MOT and British Standard BSAU159.",
     readTime: "5 min read",
     summary: "Driving on worn tyres increases wet braking distances dramatically and puts your vehicle at risk of failing UK MOT and British Standard BSAU159.",

@@ -5,12 +5,12 @@ const articlesListSchema = {
   "@graph": [
     {
       "@type": "CollectionPage",
-      "name": "Mobile Tyre Fitting Articles &amp; Guides | Express Fit Mobile Tyres",
-      "description": "Expert guides, tips, and local tyre fitting information from Express Fit Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
+      "name": "Mobile Tyre Fitting Articles &amp; Guides | Expressfit Mobile Tyres",
+      "description": "Expert guides, tips, and local tyre fitting information from Expressfit Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
       "url": `${SITE_URL}/articles`,
       "publisher": {
         "@type": "Organization",
-        "name": "Express Fit Mobile Tyres",
+        "name": "Expressfit Mobile Tyres",
         "url": SITE_URL
       }
     },

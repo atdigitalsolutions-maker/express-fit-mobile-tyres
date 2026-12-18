@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 
 const location = {
-  name: "Express Fit Mobile Tyres â€” Edinburgh",
+  name: "Expressfit Mobile Tyres â€” Edinburgh",
   address: "Edinburgh & The Lothians",
   city: "Edinburgh",
   postcode: "",

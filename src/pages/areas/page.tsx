@@ -27,12 +27,12 @@ export default function AreasPage() {
           "@graph": [
             {
               "@type": "CollectionPage",
-              "name": "Mobile Tyre Fitting Coverage Areas | Express Fit Mobile Tyres",
-              "description": "Discover all areas covered by Express Fit Mobile Tyres across Edinburgh and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
+              "name": "Mobile Tyre Fitting Coverage Areas | Expressfit Mobile Tyres",
+              "description": "Discover all areas covered by Expressfit Mobile Tyres across Edinburgh and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
               "url": `${import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk"}/areas`,
               "publisher": {
                 "@type": "Organization",
-                "name": "Express Fit Mobile Tyres",
+                "name": "Expressfit Mobile Tyres",
                 "url": import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk"
               }
             },

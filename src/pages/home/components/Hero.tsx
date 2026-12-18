@@ -20,7 +20,7 @@ export default function Hero() {
         <div className="max-w-2xl">
           <h1 className="leading-tight mb-6 tracking-tight">
             <span className="block text-6xl md:text-8xl font-extrabold text-white mb-2">
-              Express Fit Mobile Tyres
+              Expressfit Mobile Tyres
             </span>
             <span className="block text-4xl md:text-6xl font-bold text-white">
               Fitted at Your Door

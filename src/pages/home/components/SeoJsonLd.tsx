@@ -5,7 +5,7 @@ const schemas = [
     "@context": "https://schema.org",
     "@type": "AutoRepair",
     "@id": `${SITE_URL}/#localbusiness`,
-    "name": "Express Fit Mobile Tyres",
+    "name": "Expressfit Mobile Tyres",
     "description": "Professional mobile tyre fitting across Edinburgh and Central Scotland. We come to your home, office or roadside. Same-day and 24/7 emergency service available, all major tyre brands stocked.",
     "url": SITE_URL,
     "telephone": "0131 381 2432",
@@ -203,7 +203,7 @@ const schemas = [
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": "Express Fit Mobile Tyres",
+    "name": "Expressfit Mobile Tyres",
     "url": SITE_URL,
     "potentialAction": {
       "@type": "SearchAction",

@@ -89,7 +89,7 @@ export default function Footer() {
         <div className="flex flex-col items-center gap-4 pt-8">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 w-full">
             <p className="text-gray-500 text-xs">
-              &copy; {new Date().getFullYear()} Express Fit Mobile Tyres. All rights reserved.
+              &copy; {new Date().getFullYear()} Expressfit Mobile Tyres. All rights reserved.
             </p>
             <div className="flex items-center gap-5">
               <a

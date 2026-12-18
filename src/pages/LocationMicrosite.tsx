@@ -36,7 +36,7 @@ export default function LocationMicrosite() {
     script.text = JSON.stringify({
       "@context": "https://schema.org",
       "@type": "AutoRepair",
-      name: `Express Fit Mobile Tyres - ${location.name} (Same-Day Home, Driveway, Office & Van Fitting)`,
+      name: `Expressfit Mobile Tyres - ${location.name} (Same-Day Home, Driveway, Office & Van Fitting)`,
       url: `https://expressfitmobiletyres.co.uk/mobile-tyre-fitting-${location.slug}`,
       telephone: "+441313812432",
       priceRange: "$$",
@@ -99,7 +99,7 @@ export default function LocationMicrosite() {
               Guides
             </Link>
             <a
-              href="tel:01313812432"
+              href="tel:0131 381 2432"
               className="bg-red-600 hover:bg-red-500 text-white font-bold px-4 py-2 rounded-xl text-sm sm:text-base"
             >
               Call 24/7: 0131 381 2432
@@ -120,7 +120,7 @@ export default function LocationMicrosite() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="tel:01313812432"
+            href="tel:0131 381 2432"
             className="bg-red-600 hover:bg-red-500 text-white font-bold px-8 py-4 rounded-xl text-lg"
           >
             Call Now: 0131 381 2432
@@ -165,7 +165,7 @@ export default function LocationMicrosite() {
 
       <footer className="border-t border-gray-800 py-8 text-center text-gray-500 text-sm px-4">
         <p>
-          (c) {new Date().getFullYear()} Express Fit Mobile Tyres | expressfitmobiletyres.co.uk | 24/7 Dispatch: 0131 381 2432
+          (c) {new Date().getFullYear()} Expressfit Mobile Tyres | expressfitmobiletyres.co.uk | 24/7 Dispatch: 0131 381 2432
         </p>
       </footer>
     </div>
