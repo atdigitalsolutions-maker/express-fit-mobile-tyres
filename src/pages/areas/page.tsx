@@ -21,41 +21,7 @@ export default function AreasPage() {
   return (
     <div className="w-full min-w-[320px] bg-white">
       {/* JSON-LD */}
-      <script type="application/ld+json">
-        {JSON.stringify({
-          "@context": "https://schema.org",
-          "@graph": [
-            {
-              "@type": "CollectionPage",
-              "name": "Mobile Tyre Fitting Coverage Areas | Expressfit Mobile Tyres",
-              "description": "Discover all areas covered by Expressfit Mobile Tyres across Edinburgh and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
-              "url": `${import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk"}/areas`,
-              "publisher": {
-                "@type": "Organization",
-                "name": "Expressfit Mobile Tyres",
-                "url": import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk"
-              }
-            },
-            {
-              "@type": "BreadcrumbList",
-              "itemListElement": [
-                {
-                  "@type": "ListItem",
-                  "position": 1,
-                  "name": "Home",
-                  "item": `${import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk"}/`
-                },
-                {
-                  "@type": "ListItem",
-                  "position": 2,
-                  "name": "Coverage Areas",
-                  "item": `${import.meta.env.VITE_SITE_URL ?? "https://www.expressfitmobiletyres.co.uk"}/areas`
-                }
-              ]
-            }
-          ]
-        })}
-      </script>
+      
 
       {/* Hero */}
       <section className="relative w-full bg-gray-950 pt-32 pb-16 md:pt-40 md:pb-24">
