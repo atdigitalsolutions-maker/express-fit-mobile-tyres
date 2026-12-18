@@ -91,7 +91,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Our Edinburgh Depot | Expressfit Mobile Tyres",
       description:
-        "Visit Expressfit Mobile Tyres at our Edinburgh depot on 24/7 Mobile Service – Edinburgh & The Lothians. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
+        "Visit Expressfit Mobile Tyres at our Edinburgh depot on 24/7 Mobile Service - Edinburgh & The Lothians. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
       keywords:
         "tyre fitting Edinburgh depot, tyre shop Edinburgh, Expressfit Mobile Tyres location, Edinburgh tyre centre",
       canonical: `${SITE_URL}/locations`,
